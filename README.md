@@ -21,10 +21,10 @@ Counted directly from `data/listing_events.jsonl` — rerun
 <!--STATS-->
 | | |
 |---|---|
-| Events logged | **30,976** |
-| Of which pre-listing config flips | **28,387** |
-| Distinct tokens seen | **3,736** |
-| Period covered | **2026-05-02 → 2026-12-28** (240 days) |
+| Events logged | **31,117** |
+| Of which pre-listing config flips | **28,526** |
+| Distinct tokens seen | **3,739** |
+| Period covered | **2026-05-02 → 2026-12-29** (241 days) |
 | Average | ~129 events/day |
 | Polling interval | **300 s** (5 minutes), per exchange |
 | Published with a delay of | **24h** (the live feed is the paid product) |
@@ -33,14 +33,14 @@ Counted directly from `data/listing_events.jsonl` — rerun
 
 | Source | Events |
 |---|---|
-| `coin_config.gate` | 21,131 |
-| `coin_config.mexc` | 4,131 |
-| `coin_config.binance` | 1,972 |
+| `coin_config.gate` | 21,238 |
+| `coin_config.mexc` | 4,154 |
+| `coin_config.binance` | 1,979 |
 | `coinbase` | 1,635 |
-| `coin_config.kucoin` | 1,153 |
+| `coin_config.kucoin` | 1,155 |
 | `okx` | 393 |
 | `bybit` | 351 |
-| `upbit` | 118 |
+| `upbit` | 120 |
 | `binance` | 66 |
 | `bithumb` | 26 |
 <!--/STATS-->
@@ -75,7 +75,7 @@ they are logged for context and to make announcement timing checkable.
 a coin's deposits from off to on — `previous_deposit_enable: false` →
 `deposit_enable: true`. **That transition alone is the test.** The withdrawal
 flags are recorded in every row for context and are *not* part of it. In this
-log <!--WOPEN-->**26,855 of 28,387 flagged rows (95%) have withdrawals open**<!--/WOPEN-->,
+log <!--WOPEN-->**26,991 of 28,526 flagged rows (95%) have withdrawals open**<!--/WOPEN-->,
 so do not read the flag as "deposits on, withdrawals shut" — the sample row
 above is the typical case, not the exception.
 
